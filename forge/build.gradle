@@ -1,0 +1,58 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+
+def commonProperties = new Properties()
+file('../gradle.properties').withInputStream { commonProperties.load(it) }
+
+group = 'dev.adaptiveevolution'
+version = commonProperties.getProperty('mod_version')
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+sourceSets.main.java.srcDir '../src/main/java'
+
+minecraft {
+    mappings channel: 'official', version: '1.21.1'
+    reobf = false
+
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            args '--mixin.config=adaptive_evolution.mixins.json'
+            mods {
+                adaptive_evolution { source sourceSets.main }
+            }
+        }
+        client {}
+        server { args '--nogui' }
+    }
+}
+
+repositories {
+    maven {
+        url = 'https://libraries.minecraft.net/'
+        content { includeGroup 'com.mojang' }
+    }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.21.1-52.1.0'
+}
+
+processResources {
+    from('../src/main/resources') {
+        include 'adaptive_evolution.mixins.json'
+        include 'assets/adaptive_evolution/**'
+    }
+    inputs.property('version', project.version)
+    filesMatching('META-INF/mods.toml') { expand(version: project.version) }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+jar {
+    manifest.attributes('MixinConfigs': 'adaptive_evolution.mixins.json')
+}

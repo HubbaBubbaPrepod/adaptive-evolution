@@ -1,0 +1,19 @@
+{
+  "adaptive_evolution.config.title": "Adaptive Evolution",
+  "adaptive_evolution.config.mining": "Добыча ресурсов зомби",
+  "adaptive_evolution.config.sieges": "Осады зомби",
+  "adaptive_evolution.config.settlements": "Поселения зомби",
+  "adaptive_evolution.config.looting": "Добыча из сундуков",
+  "adaptive_evolution.config.adaptation": "Общие реакции мобов",
+  "adaptive_evolution.config.defaults": "Локальные настройки · у серверов свои",
+  "adaptive_evolution.config.world": "Настройки текущего мира",
+  "adaptive_evolution.config.loading": "Чтение настроек мира…",
+  "adaptive_evolution.config.load_error": "Не удалось прочитать настройки мира.",
+  "adaptive_evolution.config.save_error": "Не удалось записать файл настроек.",
+  "adaptive_evolution.config.mining.description": "Зомби добывают ресурсы и чинят вещи.",
+  "adaptive_evolution.config.sieges.description": "Зомби ломают преграды и строят проходы.",
+  "adaptive_evolution.config.settlements.description": "Зомби строят лагеря и хранят припасы.",
+  "adaptive_evolution.config.looting.description": "Зомби ищут вещи в доступных сундуках.",
+  "adaptive_evolution.config.adaptation.description": "Мобы уклоняются или отступают после удара.",
+  "adaptive_evolution.config.save": "Сохранить"
+}

@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "dev.adaptiveevolution.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ZombieEntityMixin",
+    "MobEquipmentMixin",
+    "ZombieShieldDamageMixin",
+    "EvolutionDamageMixin",
+    "CommandsMixin",
+    "SheepMixin",
+    "SheepTemptGoalMixin",
+    "SkeletonAimMixin",
+    "SpiderMixin",
+    "SettlementTickMixin",
+    "PiglinGearMixin",
+    "MobAdaptationMixin",
+    "BarrelWarehouseMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

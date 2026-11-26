@@ -1,0 +1,19 @@
+{
+  "adaptive_evolution.config.title": "Adaptive Evolution",
+  "adaptive_evolution.config.mining": "Zombie mining",
+  "adaptive_evolution.config.sieges": "Zombie sieges",
+  "adaptive_evolution.config.settlements": "Zombie settlements",
+  "adaptive_evolution.config.looting": "Chest looting",
+  "adaptive_evolution.config.adaptation": "Shared mob reactions",
+  "adaptive_evolution.config.defaults": "Local defaults · server settings are managed separately",
+  "adaptive_evolution.config.world": "Settings for this world",
+  "adaptive_evolution.config.loading": "Reading world settings…",
+  "adaptive_evolution.config.load_error": "Could not read world settings.",
+  "adaptive_evolution.config.save_error": "Could not write the settings file.",
+  "adaptive_evolution.config.mining.description": "Zombies gather resources and repair gear.",
+  "adaptive_evolution.config.sieges.description": "Zombies break barriers and build paths.",
+  "adaptive_evolution.config.settlements.description": "Zombies build camps and store supplies.",
+  "adaptive_evolution.config.looting.description": "Zombies look for gear in accessible chests.",
+  "adaptive_evolution.config.adaptation.description": "Mobs dodge or retreat after a hit.",
+  "adaptive_evolution.config.save": "Save"
+}

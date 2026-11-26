@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="[52,)"
+license="Unspecified"
+
+[[mods]]
+modId="adaptive_evolution"
+version="${version}"
+displayName="Adaptive Evolution"
+description="Mobs share evolution progress across a Minecraft save."
+
+[[dependencies.adaptive_evolution]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
